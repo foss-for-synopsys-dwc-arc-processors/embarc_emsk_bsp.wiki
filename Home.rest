@@ -34,6 +34,16 @@ Follow these steps to build a sample application.
 
 #. Make sure the ARC GNU toolchain is installed in your environment.
 
+#. Generate board configuration files and move them to the application folder. Use following command for the EMSK 2.3 board and ARC EM7D.
+
+.. code-block:: console
+   
+   # EMSK 2.3, ARC EM7D
+   cd embarc_osp\board\emsk\configs\23
+   tcftool arcem7d.tcf -q -x C_defines,arc_core_config.h -x ccac.arg
+
+#. Copy linker script to the application folder
+
 #. Navigate to the embARC OSP directory and go to *hello world* example.
 
 .. code-block:: console
@@ -43,7 +53,7 @@ Follow these steps to build a sample application.
    # ARC GNU
    cd embarc_bsp\example\hello\arcgnu
 
-#. Build the :ref:`example_blinky` example for the EMSK 2.3 board and ARC EM11D.
+#. Build the :ref:`example` example for the EMSK 2.3 board and ARC EM11D.
 
 .. code-block:: console
 
