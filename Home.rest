@@ -60,7 +60,7 @@ Follow these steps to build a sample application.
       cd ..\..\..\..\example\hello\arcgnu
       mv linker_gnu.ld arc_core.ld
 
-#. Build the *hello world* example for the EMSK 2.3 board and ARC EM11D.
+#. Build the *hello world* example for the EMSK 2.3 board and ARC EM7D.
 
    .. code-block:: console
 
