@@ -19,7 +19,7 @@ We'll begin by using git to clone the repository anonymously.
    # On Linux
    cd ~
    # embARC BSP for EMSK
-   git clone https://github.com/foss-for-synopsys-dwc-arc-processors/embarc_emsk_bsp.git embarc_emsk_bsp
+   git clone https://github.com/foss-for-synopsys-dwc-arc-processors/embarc_emsk_bsp.git embarc_bsp
 
 You have successfully checked out a copy of the source code to your local machine.
 
@@ -39,7 +39,7 @@ Follow these steps to build a sample application.
    .. code-block:: console
    
       # EMSK 2.3, ARC EM7D
-      cd embarc_osp\board\emsk\configs\23
+      cd embarc_bsp\board\emsk\configs\23
       # MetaWare
       tcftool arcem7d.tcf -q -x C_defines,arc_core_config.h -x ccac.arg   
       # ARC GNU
@@ -57,17 +57,8 @@ Follow these steps to build a sample application.
       # ARC GNU
       mv arc_core_config.h gcc.arg ../../../../example/hello/arcgnu
       cp ld\linker_gnu.ld ../../../../example/hello/arcgnu
-      cd ..\..\..\..\example\hello\mwdt
+      cd ..\..\..\..\example\hello\arcgnu
       mv linker_gnu.ld arc_core.ld
-
-#. Navigate to the embARC OSP directory and go to *hello world* example.
-
-   .. code-block:: console
-   
-      # MetaWare
-      cd embarc_osp\example\hello\mwdt
-      # ARC GNU
-      cd embarc_bsp\example\hello\arcgnu
 
 #. Build the *hello world* example for the EMSK 2.3 board and ARC EM11D.
 
