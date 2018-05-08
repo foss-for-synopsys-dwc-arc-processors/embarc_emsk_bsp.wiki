@@ -57,7 +57,7 @@ Follow these steps to build a sample application.
       # ARC GNU
       mv arc_core_config.h gcc.arg ../../../../example/hello/arcgnu
       cp ld\linker_gnu.ld ../../../../../example/hello/arcgnu
-      cd ..\..\..\..\example\hello\arcgnu
+      cd ..\..\..\..\..\example\hello\arcgnu
       mv linker_gnu.ld arc_core.ld
 
 #. Build the *hello world* example for the EMSK 2.3 board and ARC EM7D.
