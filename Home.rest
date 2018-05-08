@@ -56,7 +56,7 @@ Follow these steps to build a sample application.
       mv linker_mw.ld arc_core.ld
       # ARC GNU
       mv arc_core_config.h gcc.arg ../../../../example/hello/arcgnu
-      cp ld\linker_gnu.ld ../../../../example/hello/arcgnu
+      cp ld\linker_gnu.ld ../../../../../example/hello/arcgnu
       cd ..\..\..\..\example\hello\arcgnu
       mv linker_gnu.ld arc_core.ld
 
